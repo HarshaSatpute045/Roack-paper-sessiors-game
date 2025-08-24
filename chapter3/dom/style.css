@@ -1,0 +1,37 @@
+
+.box
+{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 5px;
+    background-color: aquamarine;
+    text-align: center;
+}
+
+
+
+
+/* .heading{
+    color: blue;
+   transform: scale(1.2);
+   transition: transform 0.2s ease-in-out;
+   
+}
+.heading:hover{
+    color: red;
+    transition: calc(0.1s);
+}
+body{
+    background-color: rgb(194, 129, 138);
+
+
+}
+button{
+    background-color: lightblue;
+    color: darkblue;
+}
+button:hover{
+    background-color: darkblue;
+    color: white;
+} */
